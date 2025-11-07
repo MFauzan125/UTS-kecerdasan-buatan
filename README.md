@@ -52,13 +52,6 @@ git clone https://github.com/username/hate-speech-detection.git
 
 ---
 
-## 📝 Laporan Lengkap
-
-Untuk dokumentasi lengkap proyek ini, silakan baca:
-- 📄 [Laporan UTS (PDF)](https://github.com/Hapiyansyah/uts-hate-speech-detection/raw/c06aea043ca67d4bcce9b4de0533b8fcdac7d622/laporan_uts.pdf)
-
----
-
 ## 📌 Catatan
 
 **Disclaimer:** Model ini dibuat untuk tujuan edukatif. Penggunaan untuk deteksi ujaran kebencian di dunia nyata memerlukan pengembangan lebih lanjut dengan dataset yang lebih besar dan diverse.
